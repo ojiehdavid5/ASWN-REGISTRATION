@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ASWN Registration Confirmation</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #0a1110;
+        color: #ffffff;
+        font-family: 'Inter', Arial, sans-serif;
+      }
+      .container {
+        width: 100%;
+        max-width: 640px;
+        margin: 0 auto;
+        background-color: #04120f;
+        border-radius: 24px;
+        overflow: hidden;
+        border: 1px solid #0d2b1f;
+      }
+      .hero {
+        width: 100%;
+        display: block;
+      }
+      .content {
+        padding: 32px;
+      }
+      .brand {
+        color: #00ff41;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        font-size: 12px;
+        margin-bottom: 18px;
+      }
+      h1 {
+        margin: 0 0 16px;
+        font-size: 32px;
+        line-height: 1.1;
+        color: #ffffff;
+      }
+      p {
+        margin: 0 0 18px;
+        line-height: 1.75;
+        color: #c4f9bb;
+      }
+      .button {
+        display: inline-block;
+        background-color: #00ff41;
+        color: #000000;
+        text-decoration: none;
+        font-weight: 700;
+        padding: 14px 24px;
+        border-radius: 999px;
+      }
+      .details {
+        background-color: #071b16;
+        border-radius: 18px;
+        padding: 20px;
+        margin-top: 24px;
+      }
+      .details strong {
+        display: inline-block;
+        width: 110px;
+        color: #a7ff9b;
+      }
+      .footer {
+        margin-top: 32px;
+        font-size: 14px;
+        color: #7edca7;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        class="hero"
+        src="https://cdn.magicpatterns.com/uploads/hBfHDSqJHfbiXCPNwcN2Gv/IMG_6804.png"
+        alt="ASWN Life After School"
+      />
+      <div class="content">
+        <div class="brand">ASWN Registration Confirmation</div>
+        <h1>Thank you for registering, {{to_name}}!</h1>
+        <p>
+          Welcome to <strong>ASWN: Life After School</strong>. We are excited to have you join us on <strong>{{event_date}}</strong> at <strong>{{event_time}}</strong>.
+          Your registration is confirmed and we look forward to seeing you at the International Conference Center (ICC).
+        </p>
+        <div class="details">
+          <p><strong>Attendee:</strong> {{to_name}}</p>
+          <p><strong>Email:</strong> {{to_email}}</p>
+          <p><strong>Event:</strong> {{event_name}}</p>
+          <p><strong>Date:</strong> {{event_date}}</p>
+          <p><strong>Time:</strong> {{event_time}}</p>
+          <p><strong>Venue:</strong> {{event_location}}</p>
+        </div>
+        <a class="button" href="https://aswn.example.com" target="_blank">Visit Event Page</a>
+        <div class="footer">
+          <p>See you soon! If you have any questions, reply to this email.</p>
+          <p>ASWN Team</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

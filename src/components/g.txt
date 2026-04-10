@@ -1,0 +1,3 @@
+curl -L -X POST "https://script.google.com/macros/s/AKfycbxUKraK8LLrhVBymMeZD4hw2wvbIUdWHv0mTA3nPU5HqUcQWmj_UtzaccOROiHH4pvxKA/exec" \
+  -H "Content-Type: application/json" \
+  -d '{"fullName":"Test User","regNumber":"1234567","schoolMail":"test@lmu.edu.ng"}'
